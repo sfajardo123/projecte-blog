@@ -20,7 +20,7 @@ main{
     flex: 1;
 }
 .bg-light{
-    background-color:#f7f7f9 !important;
+    background-color:#f7f7f9;
 }
 .container-noticias{
     width: 80%;
@@ -32,7 +32,7 @@ main{
 .header {
     border:none;
     border-radius: 0;
-    background-color: #f7f7f9 !important;
+    background-color: #f7f7f9;
 }
 .header h1 {
     font-family: Georgia, 'Times New Roman', Times, serif;

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>The NEWS* </title>
+    <title>The NEWS* -Contact </title>
     <meta name="description" content="The news - EL meu blog de notiices">
     <!--GOOGLE FONTS-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,7 +32,7 @@
                             <button type="button" class="busqueda" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
                                 <img src="assets/img/Container.png" alt="cerca">
                             </button>
-                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                            <ul class="dropdown-menu">
                                 <li><a class="dropdown-item" href="index.html">Menu</a></li>
                                 <li><a class="dropdown-item" href="news.html">Noticias</a></li>
                                 <li><a class="dropdown-item" href="new.html">Ultima hora</a></li>
@@ -48,18 +48,64 @@
                 <!-- Enlaces del Menu; INDEX,NEW,NEWS... -->
                 <nav class="border-top border-bottom border-dark py-1">
                     <ul class="nav justify-content-center">
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                     <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
                     <li class="nav-item"><a class="nav-link" href="new.html">Article</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
                     </ul>
                 </nav>
             </div>
         </header>    
-        <main class="">
-
-        
-        
+        <main class="pt-3">
+            <section>
+                <div class="d-flex justify-content-between align-items-center pb-3 mb-4 latest-header mt-2">
+                    <h2 class="latest-titulo m-0">Contact</h2>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-12 col-lg-8">
+                        <form action="#" method="POST">
+                            <div class="mb-3">
+                                <label for="nom" class="form-label">Nom</label>
+                                <input type="text" id="nom" name="nom" class="form-control" placeholder="El teu nom" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="correo" class="form-label">Email</label>
+                                <input type="email" id="correo" name="correo" class="form-control" placeholder="nom@exemple.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="assumpte" class="form-label">Assumpte</label>
+                                <select id="assumpte" name="assumpte" class="form-select" required>
+                                    <option value="">Selecciona un assumpte</option>
+                                    <option value="suggeriment">Suggeriment</option>
+                                    <option value="reclamacio">Reclamació</option>
+                                    <option value="noticia">Enviar una noticia</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="missatge" class="form-label">Missatge</label>
+                                <textarea id="missatge" name="missatge" class="form-control" rows="5" placeholder="Escriu el teu missatge aquí..." required></textarea>
+                            </div>
+                            <div class="form-check mb-4">
+                                <input type="checkbox" id="acceptar" name="acceptar" class="form-check-input" required>
+                                <label for="acceptar" class="form-check-label">Accepto la política de privacitat</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Enviar</button>
+                        </form>
+                    </div>
+                    <aside class="col-md-12 col-lg-4">
+                        <div class="card border border-dark bg-transparent p-4 h-100">
+                            <h3 class="h5 fw-bold mb-3">Informació de contacte</h3>
+                            <p class="mb-1 fw-bold small"> Direcció</p>
+                            <p class="text-muted small mb-3">Camí de la Cabana, 31, 07141 Benestar - Sa Cabana, Illes Balears </p>
+                            <ul>
+                                <li><strong>Email:</strong> contacte@thenews.com</li>
+                                <li><strong>Telèfon:</strong> 902 123 456</li>
+                                <li><strong>Horario:</strong> 10:00 - 18:00</li>
+                            </ul>
+                        </div>
+                    </aside>
+                </div>
+            </section>
         </main>
         <footer class="footer mt-5">
             <div class="footer-top py-3">

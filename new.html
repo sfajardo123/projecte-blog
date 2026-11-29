@@ -3,31 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>The news - El teu Blog de noticies </title>
+    <title>The NEWS* - Article </title>
+    <meta name="description" content="The news - EL meu blog de notiices">
+    <!--GOOGLE FONTS-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!--BOOSTRAP-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">    <!-- CODIGO CSS-->
     <link rel = "stylesheet" href="assets/css/styles.css">
 </head>
 <body> 
-    <div class="container-noticias" style="width: 80%;">
+    <div class="container my-4 container-noticias">
         <header>
-            <div class="card header mx-auto py-3 bg-light">
+            <div class="header pb-2">
                 <!--Zona superior fecha,logo,etc -->
-                <div class="d-flex justify-content-between align-items-center border-top border-bottom border-dark">
+                <div class="d-flex justify-content-between align-items-center py-2 border-top border-bottom border-dark">
                     <!--IZQUIERDA-->
-                    <div class="d-flex align-items-center">
-                        <img src="/assets/img/SVG.png" alt="LOGO">
-                        <span class="navbar-brand mb-0 h1"> Tuesday, October 29,2024</span>
+                    <div class="d-flex align-items-center gap-2">
+                        <img src="assets/img/SVG.png" class="iconos-pequeños" alt="mundo">
+                        <span class="fecha"> Tuesday, October 29,2024</span>
                     </div>
                     <!-- DERECHA-->
-                    <div class="d-flex align-items-center" >
+                    <div class="d-flex align-items-center gap-2" >
                         <a href="index.html">The Menu ></a>
                         <!--DROPDOWN -->
                         <div class="dropdown">
                             <button type="button" class="busqueda" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
-                                <img src="/assets/img/Container.png" alt="cerca">
+                                <img src="assets/img/Container.png" alt="cerca">
                             </button>
-                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                            <ul class="dropdown-menu">
                                 <li><a class="dropdown-item" href="index.html">Menu</a></li>
                                 <li><a class="dropdown-item" href="news.html">Noticias</a></li>
                                 <li><a class="dropdown-item" href="new.html">Ultima hora</a></li>
@@ -36,45 +41,156 @@
                         </div>
                     </div>
                 </div> 
-                
                         <!-- Titulo -->
-                <div class="text-center">
+                <div class="text-center py-3">
                     <h1 class="display-4 fw-bold m-0">The NEWS*</h1>
                 </div>
                 <!-- Enlaces del Menu; INDEX,NEW,NEWS... -->
-                <nav class="border-top border-bottom border-dark">
+                <nav class=" navbar justify-content-center border-top border-bottom border-dark py-1" aria-label="Menu principal">
                     <ul class="nav justify-content-center">
-                    <li class="nav-item ">
-                        <a class="nav-link active" aria-current="page" href="index.html"> World News </a>
-                            </li>
-                    <li class="nav-item ">
-                        <a class="nav-link" href="news.html">Politics</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="new.html">Business</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Technology</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Health</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Sports</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Culture</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="contact.html">Podcast</a>
-                    </li>
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="new.html">Article</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                     </ul>
                 </nav>
             </div>
         </header>    
-        <main class="p-3">
-
+        <main class="pt-3">
+            <section>
+                <div class="d-flex flex-wrap justify-content-between align-items-center pb-3 mb-4 latest-header mt-2">
+                    <h2 class="latest-titulo m-0">POLITICS NEWS</h2>
+                </div>
+                <div class="row g-4">
+                    <!-- Tarjeta 1 -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/arti.png" class="rounded" alt="WORLD NEWS">
+                            <div>
+                                <p>Far-Right Prepares for Post-Election Violence</p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- TARJETA 2 medio -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/arti2.png" class="rounded" alt="TECHNOLOGY">
+                            <div>
+                                <p>Elon Musk's $1M Giveaways Spark Controversy </p>
+                                    <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- TARJETA 3 derecha-->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/arti3.png" class="rounded" alt="TECHNOLOGY">
+                            <div>
+                                <p>US Election Update:A Divided Nation </p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- TARJETA 4 abajo -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/arti4.png" class="rounded" alt="TECHNOLOGY">
+                            <div>
+                                <p>Trump's Potential Cabinet</p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- TARJETA 4 medio-->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/arti5.png" class="rounded" alt="TECHNOLOGY">
+                            <div>
+                                <p>Kamala Harris's Policies</p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+                <!-- TARJETA NOTICIAS 2 -->
+            <section>
+                <div class="d-flex flex-wrap justify-content-between align-items-center pb-3 mb-4 latest-header mt-2">
+                    <h2 class="latest-titulo m-0">TECHNOLOGY NEWS</h2>
+                </div>
+                <div class="row g-4">
+                    <!-- Tarjeta 1 -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/new1.png" class="rounded" alt="WORLD NEWS">
+                            <div>
+                                <p>Understanding the role of big data in driving technological </p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- Tarjeta 2 -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/new2.png" class="rounded" alt="WORLD NEWS">
+                            <div>
+                                <p>Latest Innovations Pave the Way to a Sustainable Future</p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- Tarjeta 3 -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/new3.png" class="rounded" alt="WORLD NEWS">
+                            <div>
+                                <p>Exploring the latest developments in AI, Robotics </p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- Tarjeta 4 -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/new4.png" class="rounded" alt="WORLD NEWS">
+                            <div>
+                                <p>Future of computing and what it means for society </p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- Tarjeta 5 -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/new5.png" class="rounded" alt="WORLD NEWS">
+                            <div>
+                                <p>How technology are revolutionizing urban living</p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
         </main>
+        <footer class="footer mt-5">
+            <div class="footer-top py-3">
+                <h2 class="footer-logo m-0"> The News*</h2>
+            </div>
+            <div class="footer-bottom d-flex justify-content-between align-items-center py-3">
+                <div class="d-flex align-items-center gap-3">
+                    <img src="assets/img/Link → SVG.png" alt="icono">
+                    <span>Copyright © 2024 - The News - All rights reserved</span>
+                </div>
+                <div class="d-flex align-items-center gap-3">
+                    <a href="#"><img src="assets/img/ig.png" alt="instagram"></a>
+                    <a href="#"><img src="assets/img/SVG(1).png" alt="Linkedin"></a>
+                    <a href="#"><img src="assets/img/Link.png" alt="youtube"></a>
+                    <a href="#"><img src="assets/img/Link(1).png" alt="twitter"></a>
+                    <a href="#"><img src="assets/img/Link(2).png" alt="reddit"></a>
+                </div>
+            </div>
+        </footer>
     </div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
 </body>

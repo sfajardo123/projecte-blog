@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>The NEWS* </title>
+    <title>The NEWS* - News </title>
     <meta name="description" content="The news - EL meu blog de notiices">
     <!--GOOGLE FONTS-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,7 +32,7 @@
                             <button type="button" class="busqueda" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
                                 <img src="assets/img/Container.png" alt="cerca">
                             </button>
-                            <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton1">
+                            <ul class="dropdown-menu">
                                 <li><a class="dropdown-item" href="index.html">Menu</a></li>
                                 <li><a class="dropdown-item" href="news.html">Noticias</a></li>
                                 <li><a class="dropdown-item" href="new.html">Ultima hora</a></li>
@@ -46,43 +46,111 @@
                     <h1 class="display-4 fw-bold m-0">The NEWS*</h1>
                 </div>
                 <!-- Enlaces del Menu; INDEX,NEW,NEWS... -->
-                <nav class="border-top border-bottom border-dark py-1">
+                <nav class=" navbar justify-content-center border-top border-bottom border-dark py-1" aria-label="Menu principal">
                     <ul class="nav justify-content-center">
-                    <li class="nav-item"><a class="nav-link" aria-current="page" href="index.html">Home</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="news.html">News</a></li>
-                    <li class="nav-item"><a class="nav-link" href="new.html">Article</a></li>
-                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="news.html">News</a></li>
+                        <li class="nav-item"><a class="nav-link" href="new.html">Article</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                     </ul>
                 </nav>
             </div>
         </header>    
         <main class="pt-3">
-            <!-- TARJETA 1  abajo laterst izq-->
-            <div class="latest-grid-inferior mt-4 mb-4">
-                <div class="noticia-media">
-                    <img src="assets/img/66da9f082769115a30bf4133_news-thumb-03-p-800.jpg.png" class="rounded" alt="WORLD NEWS">
-                    <div> 
-                        <p>Strategies for succes in a competitive landscape</p>
-                        <span> Business - Sep 9,2024 </span>
+            <section>
+                <div class="d-flex flex-wrap justify-content-between align-items-center pb-3 mb-4 latest-header mt-2">
+                    <h2 class="latest-titulo m-0">WORLD NEWS</h2>
+                </div>
+                <div class="row g-4">
+                    <!-- Tarjeta 1 -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/FOTO.png" class="rounded" alt="WORLD NEWS">
+                            <div>
+                                <p>Understanding the social movements reshaping our world today</p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- TARJETA 2 medio -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/ns.png" class="rounded" alt="TECHNOLOGY">
+                            <div>
+                                <p>The global finance landscape and its implications for all </p>
+                                    <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- TARJETA 3 derecha-->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/pps.png" class="rounded" alt="TECHNOLOGY">
+                            <div>
+                                <p>Examining the challenges and responses of nations </p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- TARJETA 4 abajo -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/sss.png" class="rounded" alt="TECHNOLOGY">
+                            <div>
+                                <p> A comprehensive analysis of the state of global affairs</p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- TARJETA 4 medio-->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/ssfer.png" class="rounded" alt="TECHNOLOGY">
+                            <div>
+                                <p>Celebrating diversity and shared human experiences </p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
                     </div>
                 </div>
-                <!-- TARJETA 2 abajo de latest medio -->
-                <div class="noticia-media">
-                    <img src="assets/img/moto.png" class="rounded" alt="TECHNOLOGY">
-                    <div>
-                        <p> The latest trends in AI and innovation </p>
-                            <span> Business - Sep 9,2024</span>
+            </section>
+            <section>
+                <div class="d-flex flex-wrap justify-content-between align-items-center pb-3 mb-4 latest-header mt-2">
+                    <h2 class="latest-titulo m-0">HEALTH NEWS</h2>
+                </div>
+                <div class="row g-4">
+                    <!-- Tarjeta 1 -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/med3.png" class="rounded" alt="WORLD NEWS">
+                            <div>
+                                <p>Tailoring treatments to individual genetic profiles </p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- Tarjeta 2 -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/med2.png" class="rounded" alt="WORLD NEWS">
+                            <div>
+                                <p>How technology is revolutionizing patient experiences</p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
+                    </div>
+                    <!-- Tarjeta 3 -->
+                    <div class="col-12 col-md-4">
+                        <article class="noticia-media card border-0 bg-transparent h-100">
+                            <img src="assets/img/med1.png" class="rounded" alt="WORLD NEWS">
+                            <div>
+                                <p>Analyzing the effects of global health policies </p>
+                                <span> Guy Hawkins - Sep 9,2024 </span>
+                            </div>
+                        </article>
                     </div>
                 </div>
-                <!-- TARJETA 3 abajo latest derecha-->
-                <div class="noticia-media">
-                    <img src="assets/img/medi.png" class="rounded" alt="Health">
-                    <div>
-                        <p> Analyzing the effects of global health policies</p>
-                        <span> HEALTH - Sep 9, 2024</span>
-                    </div>
-                </div>
-             </div>
+            </section>
         </main>
         <footer class="footer mt-5">
             <div class="footer-top py-3">
