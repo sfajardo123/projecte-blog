@@ -11,25 +11,25 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <!--BOOSTRAP-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">    <!-- CODIGO CSS-->
-    <link rel = "stylesheet" href="assets/css/styles.css">
+    <link rel ="stylesheet" href="assets/css/styles.css">
 </head>
 <body> 
-    <div class="container my-4 container-noticias">
+    <div class="container-noticias">
         <header>
             <div class="header pb-2">
                 <!--Zona superior fecha,logo,etc -->
                 <div class="d-flex justify-content-between align-items-center py-2 border-top border-bottom border-dark">
                     <!--IZQUIERDA-->
                     <div class="d-flex align-items-center gap-2">
-                        <img src="assets/img/SVG.png" class="iconos-pequeños" alt="mundo">
-                        <span class="fecha"> Tuesday, October 29,2024</span>
+                        <img src="assets/img/SVG.png" alt="mundo">
+                        <span> Tuesday, October 29,2024</span>
                     </div>
                     <!-- DERECHA-->
                     <div class="d-flex align-items-center gap-2" >
                         <a href="index.html">The Menu ></a>
                         <!--DROPDOWN -->
                         <div class="dropdown">
-                            <button type="button" class="busqueda" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false">
+                            <button type="button" class="busqueda" data-bs-toggle="dropdown" aria-expanded="false">
                                 <img src="assets/img/Container.png" alt="cerca">
                             </button>
                             <ul class="dropdown-menu">
@@ -43,7 +43,7 @@
                 </div> 
                         <!-- Titulo -->
                 <div class="text-center py-3">
-                    <h1 class="display-4 fw-bold m-0">The NEWS*</h1>
+                    <h1>The NEWS*</h1>
                 </div>
                 <!-- Enlaces del Menu; INDEX,NEW,NEWS... -->
                 <nav class=" navbar justify-content-center border-top border-bottom border-dark py-1" aria-label="Menu principal">
@@ -58,14 +58,14 @@
         </header>    
         <main class="pt-3">
             <section>
-                <div class="d-flex flex-wrap justify-content-between align-items-center pb-3 mb-4 latest-header mt-2">
+                <div class=" pb-3 mb-4 latest-header">
                     <h2 class="latest-titulo m-0">WORLD NEWS</h2>
                 </div>
                 <div class="row g-4">
                     <!-- Tarjeta 1 -->
                     <div class="col-12 col-md-4">
-                        <article class="noticia-media card border-0 bg-transparent h-100">
-                            <img src="assets/img/FOTO.png" class="rounded" alt="WORLD NEWS">
+                        <article class="noticia-media h-100">
+                            <img src="assets/img/FOTO.png" class="rounded" alt="Politic news">
                             <div>
                                 <p>Understanding the social movements reshaping our world today</p>
                                 <span> Guy Hawkins - Sep 9,2024 </span>
@@ -74,7 +74,7 @@
                     </div>
                     <!-- TARJETA 2 medio -->
                     <div class="col-12 col-md-4">
-                        <article class="noticia-media card border-0 bg-transparent h-100">
+                        <article class="noticia-media h-100">
                             <img src="assets/img/ns.png" class="rounded" alt="TECHNOLOGY">
                             <div>
                                 <p>The global finance landscape and its implications for all </p>
@@ -84,7 +84,7 @@
                     </div>
                     <!-- TARJETA 3 derecha-->
                     <div class="col-12 col-md-4">
-                        <article class="noticia-media card border-0 bg-transparent h-100">
+                        <article class="noticia-media h-100">
                             <img src="assets/img/pps.png" class="rounded" alt="TECHNOLOGY">
                             <div>
                                 <p>Examining the challenges and responses of nations </p>
@@ -94,7 +94,7 @@
                     </div>
                     <!-- TARJETA 4 abajo -->
                     <div class="col-12 col-md-4">
-                        <article class="noticia-media card border-0 bg-transparent h-100">
+                        <article class="noticia-media h-100">
                             <img src="assets/img/sss.png" class="rounded" alt="TECHNOLOGY">
                             <div>
                                 <p> A comprehensive analysis of the state of global affairs</p>
@@ -104,7 +104,7 @@
                     </div>
                     <!-- TARJETA 4 medio-->
                     <div class="col-12 col-md-4">
-                        <article class="noticia-media card border-0 bg-transparent h-100">
+                        <article class="noticia-media h-100">
                             <img src="assets/img/ssfer.png" class="rounded" alt="TECHNOLOGY">
                             <div>
                                 <p>Celebrating diversity and shared human experiences </p>
@@ -121,7 +121,7 @@
                 <div class="row g-4">
                     <!-- Tarjeta 1 -->
                     <div class="col-12 col-md-4">
-                        <article class="noticia-media card border-0 bg-transparent h-100">
+                        <article class="noticia-media h-100">
                             <img src="assets/img/med3.png" class="rounded" alt="WORLD NEWS">
                             <div>
                                 <p>Tailoring treatments to individual genetic profiles </p>
@@ -131,7 +131,7 @@
                     </div>
                     <!-- Tarjeta 2 -->
                     <div class="col-12 col-md-4">
-                        <article class="noticia-media card border-0 bg-transparent h-100">
+                        <article class="noticia-media h-100">
                             <img src="assets/img/med2.png" class="rounded" alt="WORLD NEWS">
                             <div>
                                 <p>How technology is revolutionizing patient experiences</p>
@@ -141,7 +141,7 @@
                     </div>
                     <!-- Tarjeta 3 -->
                     <div class="col-12 col-md-4">
-                        <article class="noticia-media card border-0 bg-transparent h-100">
+                        <article class="noticia-media h-100">
                             <img src="assets/img/med1.png" class="rounded" alt="WORLD NEWS">
                             <div>
                                 <p>Analyzing the effects of global health policies </p>
